@@ -387,7 +387,13 @@ ul {
 ========================= */
 
 .categories {
-    background: #ffffff;
+    width: 100%;
+    max-width: none;
+
+    background: #eef4fb;
+
+    padding-left: 5%;
+    padding-right: 5%;
 }
 
 .category-grid {
@@ -399,32 +405,45 @@ ul {
 }
 
 .category-card {
-    padding: 35px 25px;
+    padding: 40px 25px;
 
-    background: #f8fafc;
+    background: #ffffff;
 
-    border: 1px solid #e2e8f0;
+    border: 1px solid #dbe5f1;
 
-    border-radius: 16px;
+    border-radius: 18px;
 
     text-align: center;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 
     transition: 0.3s;
 }
 
 .category-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
 
-    border-color: #bfdbfe;
+    border-color: #93c5fd;
 
     box-shadow:
-        0 15px 35px rgba(15, 23, 42, 0.08);
+        0 20px 40px rgba(37, 99, 235, 0.12);
 }
 
 .category-icon {
-    font-size: 3rem;
+    width: 75px;
+    height: 75px;
 
-    margin-bottom: 18px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #dbeafe;
+
+    border-radius: 18px;
+
+    font-size: 2.7rem;
 }
 
 .category-card h3 {
