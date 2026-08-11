@@ -628,10 +628,72 @@ ul {
    ABOUT
 ========================= */
 
-.about {
-    background: white;
+ .about {
+    width: 100%;
+    max-width: none;
+
+    background: #111c35;
+
+    color: #ffffff;
+
+    padding-left: 5%;
+    padding-right: 5%;
 }
 
+.about .section-heading h2 {
+    color: #ffffff;
+}
+
+.about .section-heading p:last-child {
+    color: #cbd5e1;
+}
+.about-text h3 {
+    color: #ffffff;
+}
+
+.about-text p {
+    color: #cbd5e1;
+}
+.about-stats {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.stat {
+    padding: 30px;
+
+    background: #172554;
+
+    border: 1px solid #263b68;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.stat:hover {
+    transform: translateY(-5px);
+
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.stat h3 {
+    font-size: 2.5rem;
+
+    color: #60a5fa;
+}
+
+.stat p {
+    color: #cbd5e1;
+}
 
 /* =========================
    CONTACT
