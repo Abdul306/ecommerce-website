@@ -1,1 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>ShopNova | Modern Online Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVIGATION
+    ========================== -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#" class="logo">
+                Shop<span>Nova</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="search-btn" aria-label="Search">
+                    🔍
+                </button>
+
+                <button class="cart-btn" aria-label="Shopping cart">
+                    🛒
+                    <span class="cart-count">0</span>
+                </button>
+
+                <button class="menu-toggle" aria-label="Open menu">
+                    ☰
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-small-text">
+                    WELCOME TO SHOPNOVA
+                </p>
+
+                <h1>
+                    Shop Smarter.
+                    <span>Live Better.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover quality products at great prices,
+                    carefully selected to make your everyday life better.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#products" class="btn primary-btn">
+                        Shop Now
+                    </a>
+
+                    <a href="#categories" class="btn secondary-btn">
+                        Explore Categories
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <div class="hero-icon">
+                    🛍️
+                </div>
+
+                <h3>
+                    Quality Products
+                </h3>
+
+                <p>
+                    Great products, simple shopping,
+                    and a better online experience.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CATEGORIES
+        ========================== -->
+
+        <section class="section categories" id="categories">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    SHOP BY CATEGORY
+                </p>
+
+                <h2>
+                    Find What You Need
+                </h2>
+
+                <p>
+                    Explore our popular product categories.
+                </p>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <article class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Electronics</h3>
+                    <p>Smart devices and useful technology.</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">👕</div>
+                    <h3>Fashion</h3>
+                    <p>Modern clothing and accessories.</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🏠</div>
+                    <h3>Home & Living</h3>
+                    <p>Products to improve your home.</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🎧</div>
+                    <h3>Accessories</h3>
+                    <p>Useful accessories for everyday life.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PRODUCTS
+        ========================== -->
+
+        <section class="section products" id="products">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    FEATURED PRODUCTS
+                </p>
+
+                <h2>
+                    Our Popular Products
+                </h2>
+
+                <p>
+                    Browse some of our featured products.
+                </p>
+
+            </div>
+
+
+            <div class="product-grid">
+
+
+                <!-- Product 1 -->
+
+                <article class="product-card">
+
+                    <div class="product-image product-one">
+                        💻
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Electronics
+                        </span>
+
+                        <h3>
+                            Premium Laptop
+                        </h3>
+
+                        <p class="product-description">
+                            Powerful laptop for work and productivity.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                ₦450,000
+                            </strong>
+
+                            <button
+                                class="add-cart-btn"
+                                data-name="Premium Laptop"
+                                data-price="450000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 2 -->
+
+                <article class="product-card">
+
+                    <div class="product-image product-two">
+                        🎧
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Accessories
+                        </span>
+
+                        <h3>
+                            Wireless Headphones
+                        </h3>
+
+                        <p class="product-description">
+                            Comfortable headphones with clear sound.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                ₦85,000
+                            </strong>
+
+                            <button
+                                class="add-cart-btn"
+                                data-name="Wireless Headphones"
+                                data-price="85000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 3 -->
+
+                <article class="product-card">
+
+                    <div class="product-image product-three">
+                        📱
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Electronics
+                        </span>
+
+                        <h3>
+                            Smart Phone
+                        </h3>
+
+                        <p class="product-description">
+                            Modern smartphone with powerful features.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                ₦280,000
+                            </strong>
+
+                            <button
+                                class="add-cart-btn"
+                                data-name="Smart Phone"
+                                data-price="280000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 4 -->
+
+                <article class="product-card">
+
+                    <div class="product-image product-four">
+                        👟
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Fashion
+                        </span>
+
+                        <h3>
+                            Running Shoes
+                        </h3>
+
+                        <p class="product-description">
+                            Comfortable shoes designed for everyday use.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                ₦65,000
+                            </strong>
+
+                            <button
+                                class="add-cart-btn"
+                                data-name="Running Shoes"
+                                data-price="65000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 5 -->
+
+                <article class="product-card">
+
+                    <div class="product-image product-five">
+                        ⌚
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Accessories
+                        </span>
+
+                        <h3>
+                            Smart Watch
+                        </h3>
+
+                        <p class="product-description">
+                            Track your activities and stay connected.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                ₦120,000
+                            </strong>
+
+                            <button
+                                class="add-cart-btn"
+                                data-name="Smart Watch"
+                                data-price="120000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 6 -->
+
+                <article class="product-card">
+
+                    <div class="product-image product-six">
+                        🪑
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Home & Living
+                        </span>
+
+                        <h3>
+                            Modern Chair
+                        </h3>
+
+                        <p class="product-description">
+                            Stylish and comfortable chair for your space.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                ₦95,000
+                            </strong>
+
+                            <button
+                                class="add-cart-btn"
+                                data-name="Modern Chair"
+                                data-price="95000">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section class="section about" id="about">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    ABOUT SHOPNOVA
+                </p>
+
+                <h2>
+                    Simple Shopping Experience
+                </h2>
+
+                <p>
+                    ShopNova is a practice e-commerce project
+                    designed to demonstrate modern front-end
+                    development and JavaScript functionality.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section class="section contact" id="contact">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    GET IN TOUCH
+                </p>
+
+                <h2>
+                    Contact Us
+                </h2>
+
+                <p>
+                    Have a question? Send us a message.
+                </p>
+
+            </div>
+
+
+            <form class="contact-form">
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Your message"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         SHOPPING CART
+    ========================== -->
+
+    <div class="cart-overlay"></div>
+
+    <aside class="cart-panel">
+
+        <div class="cart-header">
+
+            <h2>
+                Your Cart
+            </h2>
+
+            <button class="close-cart">
+                ✕
+            </button>
+
+        </div>
+
+
+        <div class="cart-items">
+
+            <p class="empty-cart">
+                Your cart is empty.
+            </p>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>
+                    Total:
+                </span>
+
+                <strong>
+                    ₦0
+                </strong>
+
+            </div>
+
+            <button class="checkout-btn">
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <a href="#" class="logo">
+                    Shop<span>Nova</span>
+                </a>
+
+                <p>
+                    Modern shopping made simple.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#categories">Categories</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 ShopNova. All rights reserved.
+            </p>
+
+            <p>
+                Built with HTML, CSS & JavaScript.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
