@@ -48,8 +48,8 @@ ul {
     top: 0;
     z-index: 1000;
 
-    background: rgba(255, 255, 255, 0.96);
-    border-bottom: 1px solid #e5e7eb;
+    background: #0b1220;
+    border-bottom: 1px solid #1e2a44;
 
     backdrop-filter: blur(10px);
 }
@@ -71,7 +71,7 @@ ul {
 .logo {
     font-size: 1.6rem;
     font-weight: 800;
-    color: #102a56;
+    color: #ffffff;
 }
 
 .logo span {
@@ -85,7 +85,7 @@ ul {
 }
 
 .nav-links a {
-    color: #334155;
+    color: #cbd5e1;
     font-weight: 600;
     transition: 0.3s;
 }
@@ -156,7 +156,16 @@ ul {
     justify-content: space-between;
 
     gap: 70px;
-    padding: 70px 0;
+    padding: 70px 50px;
+
+    background: linear-gradient(
+        135deg,
+        #0b1220,
+        #111c35,
+        #172554
+    );
+
+    border-radius: 0 0 30px 30px;
 }
 
 .hero-content {
@@ -197,6 +206,8 @@ ul {
     letter-spacing: -2px;
 
     margin-bottom: 25px;
+
+    color: #ffffff;
 }
 
 .hero h1 span {
@@ -206,8 +217,7 @@ ul {
 .hero-description {
     max-width: 600px;
 
-    color: #64748b;
-
+    color: #cbd5e1;
     font-size: 1.1rem;
 
     margin-bottom: 30px;
@@ -924,10 +934,10 @@ section.show {
     }
 
     .hero {
-        min-height: auto;
+    min-height: auto;
 
-        padding: 70px 0;
-    }
+    padding: 70px 25px;
+}
 
     .hero h1 {
         letter-spacing: -1px;
