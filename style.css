@@ -1080,12 +1080,20 @@ ul {
    FOOTER
 ========================= */
 
+/* =========================
+   FOOTER
+========================= */
+
 .footer {
-    padding: 60px 5% 25px;
+    width: 100%;
 
-    background: #0f172a;
+    background: #080f1f;
 
-    color: white;
+    color: #ffffff;
+
+    padding: 70px 5% 25px;
+
+    border-top: 1px solid #263b68;
 }
 
 .footer-content {
@@ -1095,16 +1103,31 @@ ul {
 
     display: flex;
 
-    align-items: flex-start;
     justify-content: space-between;
 
-    gap: 40px;
+    gap: 50px;
+}
+
+.footer h3 {
+    color: #ffffff;
+
+    font-size: 1.5rem;
+
+    margin-bottom: 10px;
+}
+
+.footer h3 span {
+    color: #3b82f6;
 }
 
 .footer p {
     color: #94a3b8;
 
     margin-top: 10px;
+
+    max-width: 450px;
+
+    line-height: 1.7;
 }
 
 .footer-links {
@@ -1113,37 +1136,55 @@ ul {
     gap: 25px;
 
     flex-wrap: wrap;
+
+    align-items: center;
 }
 
 .footer-links a {
     color: #cbd5e1;
 
+    font-weight: 600;
+
     transition: 0.3s;
 }
 
 .footer-links a:hover {
-    color: white;
+    color: #60a5fa;
+
+    transform: translateY(-2px);
 }
 
 .footer-bottom {
     max-width: 1200px;
 
-    margin: 40px auto 0;
+    margin: 45px auto 0;
 
-    padding-top: 20px;
+    padding-top: 22px;
 
-    border-top: 1px solid #334155;
+    border-top: 1px solid #26344f;
 
     display: flex;
 
     justify-content: space-between;
 
+    align-items: center;
+
     gap: 20px;
+
+    color: #64748b;
 
     font-size: 0.9rem;
 }
 
+.footer-bottom a {
+    color: #60a5fa;
 
+    transition: 0.3s;
+}
+
+.footer-bottom a:hover {
+    color: #93c5fd;
+}
 /* =========================
    SCROLL ANIMATION
 ========================= */
